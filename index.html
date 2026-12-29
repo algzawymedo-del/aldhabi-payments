@@ -946,14 +946,13 @@ dialog.ad-dlg::backdrop{background:rgba(11,19,31,.55);backdrop-filter:blur(2px)}
     if(!a){hide();return;}
     var p=a.play();
     if(p&&p.catch){p.catch(function(){showBtn();});}
-    if(!cap)cap=setTimeout(hide,2000);
   }
   if(b)b.addEventListener('click',function(){b.disabled=true;b.style.display='none';var p=a.play();
     if(p&&p.catch){p.catch(function(){setTimeout(hide,2000);});}});
   tryPlay();
   setTimeout(showBtn,900);
   setTimeout(function(){if(!done&&(!a||a.paused))showBtn();},1500);
-  setTimeout(hide,40000);
+  setTimeout(hide,30000);
 })();
 </script>
 <script>
